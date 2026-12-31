@@ -1,0 +1,15 @@
+# Build output
+dist/
+bin/
+obj/
+
+# IDE and user files
+.vs/
+*.user
+*.suo
+*.DotSettings.user
+
+# Local test artifacts
+*.log
+*.tmp
+TestResults/
