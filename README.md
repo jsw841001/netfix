@@ -1,6 +1,10 @@
 # NetFix — Windows 网络故障诊断修复
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/jsw841001/netfix)](https://github.com/jsw841001/netfix/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D4.svg)](#)
+
+**⬇️ [下载最新版 NetFix-v1.0.0.exe](https://github.com/jsw841001/netfix/releases/latest)** · 98 KB 单文件、无遥测 · 如果好用，欢迎点个 ⭐ Star
 
 一个简洁、轻量、无遥测的 Windows 桌面网络诊断小工具：启动后自动检查网卡、网关、DNS、互联网与系统代理；发现异常时，可以一键修复常见断网问题。单文件 exe，不需要安装 Python、.NET SDK 或 Visual Studio。
 
